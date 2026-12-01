@@ -1,0 +1,65 @@
+/*
+Theme Name: Global Smart Picks
+Theme URI: https://globalsmartpicks2.wordpress.com/
+Author: Global Smart Picks Editorial
+Author URI: https://globalsmartpicks2.wordpress.com/
+Description: A modern editorial and consumer decision-guide WordPress block theme designed for Global Smart Picks. Features an Ivory, Charcoal, Navy, and Electric Blue visual system, readable 65-75ch article templates, category archive layouts, and affiliate transparency blocks.
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 7.4
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: global-smart-picks
+Tags: blog, news, editorial, block-patterns, full-site-editing, wide-blocks, accessibility-ready
+*/
+
+:root {
+  --gsp-ivory: #FAFAF8;
+  --gsp-white: #FFFFFF;
+  --gsp-charcoal: #17191D;
+  --gsp-silver: #E8EAED;
+  --gsp-navy: #101D35;
+  --gsp-blue: #2864E9;
+  --gsp-cyan: #24B8D5;
+}
+
+body {
+  background-color: var(--gsp-ivory);
+  color: var(--gsp-charcoal);
+  -webkit-font-smoothing: antialiased;
+}
+
+.gsp-editorial-measure > p,
+.gsp-editorial-measure > ul,
+.gsp-editorial-measure > ol {
+  max-width: 68ch;
+  line-height: 1.75;
+}
+
+.gsp-card-hairline {
+  border: 1px solid var(--gsp-silver);
+  background: var(--gsp-white);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease;
+}
+
+.gsp-card-hairline:hover {
+  border-color: #CBD2DC;
+  transform: translateY(-2px);
+}
+
+.gsp-disclosure-box {
+  border: 1px solid var(--gsp-silver);
+  background: var(--gsp-white);
+  padding: 1.25rem 1.5rem;
+  border-radius: 6px;
+}
+
+.wp-block-navigation a {
+  text-decoration: none;
+}
+
+.wp-block-navigation a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
